@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+db.sqlite3
+myproject/posts/templates/posts/posts_list.html
